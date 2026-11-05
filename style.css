@@ -1,0 +1,94 @@
+*{
+    html, body{
+        margin: 5%;
+        font-family: Arial, sans-serif;
+    }
+    .header-content{
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        background-color: #E5E5E5;
+        border-radius: 10px;
+        border-color: #000000;
+        border-width: 1px;
+        border-style: solid;
+    }
+    .header-text{
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .icon_cara{
+        margin: 15px;
+        border-color: #000000;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 10px;
+        height: 120px;
+        width: auto;
+    }
+    .icon{
+        border-color: #000000;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 7px;
+        
+    }
+    .projects-container{
+        display: flex; ;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .main-title{
+        color: #000000;
+    }
+    .job{
+        color: #6e7977;
+        font-size: 20px;
+
+    }
+    .section-title{
+        color: #498F82;
+    }
+    .subtitle{
+        color: #020202;
+        font-weight: bold;
+    }
+    .nav-link{
+        color: #315750;
+    }
+    nav ul{
+        margin: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        gap: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        background-color: #d5f3ea;
+        text-decoration: none;
+        border-radius: 10px;
+    }
+    .nav-menu{
+      text-decoration: none;
+      color: #315750;
+    }
+    .footer-content{
+         display: flex;
+         padding-left: 20px;
+         padding-right: 20px;
+        align-items: start;
+        justify-content: start;
+        flex-direction: column;
+        background-color: #E5E5E5;
+        border-radius: 10px;
+        border-color: #000000;
+        border-width: 1px;
+        border-style: solid;
+    }
+    .section-divider{
+        border: 1px solid #498F82;
+        margin-right: 75%;
+    }
+}
