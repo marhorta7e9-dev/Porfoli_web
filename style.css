@@ -1,6 +1,6 @@
 *{
     html, body{
-        margin: 5%;
+        margin: 3%;
         font-family: Arial, sans-serif;
     }
     .header-content{
@@ -24,7 +24,7 @@
         border-width: 1px;
         border-style: solid;
         border-radius: 10px;
-        height: 120px;
+        height: 140px;
         width: auto;
     }
     .icon{
@@ -32,7 +32,17 @@
         border-width: 1px;
         border-style: solid;
         border-radius: 7px;
+        height: 30px;
+        width: auto;
         
+    }
+    .photo{
+        border-color: #000000;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 7px;
+        height: 200px;
+        width: auto;
     }
     .projects-container{
         display: flex;
